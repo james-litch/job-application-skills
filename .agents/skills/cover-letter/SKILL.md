@@ -7,6 +7,10 @@ description: Draft or revise a role-specific cover letter from Situation, Task, 
 
 Create a cover letter for the target role using the user's STAR examples as the primary source of evidence. Apply any format or length requirements from the posting or the user. Treat submission as a separate request.
 
+## Draft-only mode for a combined application
+
+Use this mode when the main agent delegates the letter draft. Use the posting, STAR excerpts, feedback, and existing draft supplied in the handoff. Apply the evidence and writing guidance in Gather the role and evidence and Draft and verify to those inputs. End the handoff by returning the draft, its supporting evidence, and any unresolved questions to the main agent. Keep this work read-only. The main agent owns source retrieval, clarifications, verification, saving and exporting documents, and all tracker and feedback writes.
+
 ## Load settings and feedback
 
 - Read `references/tracker.md` in this skill folder for private settings, tracking, and feedback. Read relevant saved feedback before drafting or revising. Save actionable feedback when the user gives it, including follow-ups that only contain feedback. For feedback-only requests, skip drafting unless the user also wants a revision.

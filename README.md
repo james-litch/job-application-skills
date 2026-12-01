@@ -65,6 +65,8 @@ In Codex, mention `$job-search`, `$job-application`, or `$cover-letter`. In Clau
 - Say “For future cover letters, keep the opening to two sentences” to save a preference.
 - Say “Mark my application for [role] at [company] as rejected. I reached the technical interview” to update the tracker.
 
+On hosts that support subagents, broad searches can split research across sources, CVs can get an independent ATS-readiness review, and a combined application can draft the cover letter in parallel with the CV. The main agent verifies the results and handles application tracker updates. The skills run directly when delegation is unavailable.
+
 When the posting requires a PDF or DOCX, the skills produce a submission copy in that format if the host supports it. The editable draft remains available for revisions.
 
 **Review every change the skills produce and verify that all content is factual before submitting any application materials.**

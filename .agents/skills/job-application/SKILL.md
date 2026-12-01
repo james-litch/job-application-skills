@@ -11,18 +11,18 @@ Prepare a role-specific copy of the user's CV and return it with ATS-readiness f
 
 - Read `references/tracker.md` in this skill folder for private settings, tracking, and feedback. Read relevant saved feedback before tailoring or revising a CV. Save actionable feedback when the user gives it, including follow-ups that only contain feedback.
 - If the user provides only a status or hiring-stage update, record it against the matching application. For feedback-only and tracker-only requests, skip the CV drafting and review steps.
-- Resolve the application row and any saved CV before creating a document. Record the verified CV on the matching row when the tracker is available. Preserve any existing cover letter link, status, and stage unless the user gives an update.
-
-## When the user asks for both documents
-
-- Use the `cover-letter` skill for the letter. Pass the posting identity, resolved tracker row and saved letter if any, key criteria, format requirements, and relevant feedback already read. Tell it that job-application owns the tracker write. If the host cannot invoke the skill directly, read and follow its installed instructions when accessible. If the cover-letter skill is unavailable, prepare the CV and say what remains.
-- Coordinate the tracker write in the job-application workflow. Resolve the row once, then record the verified document links together. If one draft cannot be completed, record whichever document was saved and report the remaining work.
+- Resolve the application row and any saved CV before creating a document. For a CV-only request, record the verified CV on the matching row when the tracker is available. Preserve any existing cover letter link, status, and stage unless the user gives an update.
 
 ## Read the role and CV
 
 - Open the posting and read the full description, including the role title, employer, responsibilities, essential and desirable criteria, and any stated CV or file-format requirements. Prefer the employer's posting. If the link is inaccessible, use an accessible official listing for the same role when available or ask for the job description.
 - Use the CV supplied for this role or the master CV from private settings. Read the full CV and inspect its structure before editing. Use the host's Google Drive and Docs tools when working with a Google Doc. If the source cannot be read, ask for a readable file or pasted text.
 - Map the role's most important criteria to evidence in the CV. Ask concise, targeted questions when an answer would materially improve the fit, such as whether the user has experience with a required tool or can substantiate outcomes with figures. Ask related questions together and continue with supported work while awaiting answers. Use the CV and confirmed answers as the source of truth for claims about the candidate.
+
+## When the user asks for both documents
+
+- Use the `cover-letter` skill for the letter. If the host cannot invoke it directly, read and follow its installed instructions. If it is unavailable, complete the CV and report what remains. Reuse the resolved tracker row, recover any existing verified letter, and gather the relevant STAR examples and saved feedback.
+- When a subagent can start with a scoped handoff and the letter can be drafted independently, delegate drafting the letter while you tailor the CV. Give it the `cover-letter` drafting instructions, employer and role, relevant posting criteria and format requirements, selected STAR evidence, applicable feedback, and current letter text for a revision. Include only the verified CV evidence needed for the letter. Ask it to return the draft, supporting evidence, and unresolved questions in draft-only mode. Draft the letter directly if delegation is unavailable or the handoff fails.
 
 ## Tailor the copy
 
@@ -38,6 +38,9 @@ Prepare a role-specific copy of the user's CV and return it with ATS-readiness f
 - If delegation is unavailable, perform an ATS-readiness review directly and disclose who performed it.
 
 ## Deliver the application materials
+
+- For a combined application, collect any delegated draft and check the letter against the CV and source evidence before saving it. Resolve inconsistencies in repeated claims such as job titles, dates, responsibilities, and results. Follow the cover-letter delivery instructions to save and verify the editable letter and any requested submission copy.
+- The main agent owns the tracker and feedback writes. Record the verified document links together on the resolved row. If one draft cannot be completed, record whichever document was saved and report the remaining work.
 
 - If the posting or user specifies PDF, DOCX, or another submission format, export or generate that file where supported and keep the editable draft. If the requested format differs from the employer's, provide both when supported and identify the submission copy. Reopen the exports to verify type, content, and layout where the host can render them. If a file cannot be produced or a check cannot be run, say what is outstanding.
 - Return the saved draft and any verified submission copy, a short summary of changes, and the highest-priority ATS suggestions and outstanding questions. Present the ATS suggestions for the user's consideration unless they ask to apply them. Return the saved draft reference even if tracking fails. Confirm tracker and saved-feedback updates or state which could not be saved.
