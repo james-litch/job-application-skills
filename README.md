@@ -47,8 +47,10 @@ Use the same Google Sheet with the application and cover letter skills and acros
 
 If you already have an application tracker, use it if it has the following tabs and columns. To set up a new tracker, create a Google Sheet with these headers in row 1.
 
-- **Applications** — Company, Role, Seniority, CV link, Cover letter link, Status, Stage reached.
+- **Applications** — Company, Role, Seniority, CV link, Cover letter link, Status, Stage reached, Job description link.
 - **Feedback** — Date saved, Applies to, Scope, Feedback.
+
+If you have an older tracker, add **Job description link** as a new column. The skills fill it in when they have verified the direct posting URL.
 
 Status can be plain text or a dropdown. Suggested options are Draft, Applied, In progress, Rejected, Offer received, Accepted, and Withdrawn. Keep Stage reached as free text so it can reflect the employer's actual process.
 
